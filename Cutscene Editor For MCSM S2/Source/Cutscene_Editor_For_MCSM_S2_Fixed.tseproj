@@ -1,0 +1,13 @@
+{
+  "formatVersion": "1",
+  "tool": {
+    "game": "TTDS",
+    "legacyBuild": true
+  },
+  "mod": {
+    "name": "Cutscene Editor For MCSM S2 (Fixed)",
+    "version": "0.0.1",
+    "author": "Arizzble",
+    "priority": 950
+  }
+}

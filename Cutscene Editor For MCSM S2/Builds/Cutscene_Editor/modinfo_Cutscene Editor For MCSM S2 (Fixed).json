@@ -1,0 +1,14 @@
+{
+  "ModDisplayName": "Cutscene Editor For MCSM S2 (Fixed)",
+  "ModVersion": "0.0.1",
+  "ModAuthor": "Arizzble",
+  "ModCompatibility": "The_Walking_Dead_Definitive_Edition",
+  "ModFiles": [
+    "Cutscene_Editor_CutsceneEditorForMCSMSFixed.ttarch2",
+    "Demo_Assets_CutsceneEditorForMCSMSFixed.ttarch2",
+    "Demo_Scene_CutsceneEditorForMCSMSFixed.ttarch2",
+    "_resdesc_50_Cutscene_Editor_CutsceneEditorForMCSMSFixed.lua",
+    "_resdesc_50_Demo_Assets_CutsceneEditorForMCSMSFixed.lua",
+    "_resdesc_50_Demo_Scene_CutsceneEditorForMCSMSFixed.lua"
+  ]
+}
